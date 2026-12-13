@@ -9,8 +9,8 @@
     <img src="https://img.shields.io/badge/stage-alpha-5b6470" alt="Alpha">
   </p>
   <p>
-    <a href="https://github.com/MichaelLisboa/warmline-personal/releases/download/v0.1.0/Warmline-Personal-0.1.0-windows.exe"><img src="assets/windows.svg" alt="Download for Windows" width="113"></a>
-    <a href="https://github.com/MichaelLisboa/warmline-personal/releases/download/v0.1.0/Warmline-Personal-0.1.0-mac.pkg"><img src="assets/mac.svg" alt="Download for Mac" width="80"></a>
+    <a href="https://github.com/MichaelLisboa/warmline-personal/releases/download/v0.2.0/Warmline-Personal-0.2.0-windows.exe"><img src="assets/windows.svg" alt="Download for Windows" width="113"></a>
+    <a href="https://github.com/MichaelLisboa/warmline-personal/releases/download/v0.2.0/Warmline-Personal-0.2.0-mac.dmg"><img src="assets/mac.svg" alt="Download for Mac" width="80"></a>
   </p>
 </div>
 
@@ -76,17 +76,15 @@ When it searches, it sends the job titles and places you approve. When it looks 
 
 | | Download | Runs on | Size |
 | --- | --- | --- | --- |
-| **Windows** | [Warmline-Personal-0.1.0-windows.exe](https://github.com/MichaelLisboa/warmline-personal/releases/download/v0.1.0/Warmline-Personal-0.1.0-windows.exe) | Windows 10 or 11, 64-bit | 62 MB |
-| **Mac** | [Warmline-Personal-0.1.0-mac.pkg](https://github.com/MichaelLisboa/warmline-personal/releases/download/v0.1.0/Warmline-Personal-0.1.0-mac.pkg) | Apple silicon, macOS 13 or later | 85 MB |
+| **Windows** | [Warmline-Personal-0.2.0-windows.exe](https://github.com/MichaelLisboa/warmline-personal/releases/download/v0.2.0/Warmline-Personal-0.2.0-windows.exe) | Windows 10 or 11, 64-bit | 62 MB |
+| **Mac** | [Warmline-Personal-0.2.0-mac.dmg](https://github.com/MichaelLisboa/warmline-personal/releases/download/v0.2.0/Warmline-Personal-0.2.0-mac.dmg) | Apple silicon, macOS 13 or later | 94 MB |
 
-It's an alpha. Things will break.
+It's an alpha. Things will break. From 0.2.0 on, it updates itself. Still on 0.1.0? Download this one once.
 
-## Your computer will complain
+## Install it
 
-The Windows version isn't signed yet, so Windows will ask if you're sure. You're sure.
-
-- **Windows.** Run the installer. If you see "Windows protected your PC", choose **More info**, then **Run anyway**.
-- **Mac.** Open the installer and it installs. It's signed and notarized by Apple.
+- **Windows.** Run the installer. It's signed, but Windows may still ask if you're sure while the signature is new. If you see "Windows protected your PC", choose **More info**, then **Run anyway**.
+- **Mac.** Open the disk image and drag Warmline Personal onto Applications. It's signed and notarized by Apple.
 
 ## One more download
 
