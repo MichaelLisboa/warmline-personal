@@ -9,8 +9,8 @@
     <img src="https://img.shields.io/badge/stage-alpha-5b6470" alt="Alpha">
   </p>
   <p>
-    <a href="https://github.com/MichaelLisboa/warmline-personal/releases/download/v0.2.0/Warmline-Personal-0.2.0-windows.exe"><img src="assets/windows.svg" alt="Download for Windows" width="113"></a>
-    <a href="https://github.com/MichaelLisboa/warmline-personal/releases/download/v0.2.0/Warmline-Personal-0.2.0-mac.dmg"><img src="assets/mac.svg" alt="Download for Mac" width="80"></a>
+    <a href="https://github.com/MichaelLisboa/warmline-personal/releases/download/v0.3.0/Warmline-Personal-0.3.0-windows.exe"><img src="assets/windows.svg" alt="Download for Windows" width="113"></a>
+    <a href="https://github.com/MichaelLisboa/warmline-personal/releases/download/v0.3.0/Warmline-Personal-0.3.0-mac.dmg"><img src="assets/mac.svg" alt="Download for Mac" width="80"></a>
   </p>
 </div>
 
@@ -49,12 +49,12 @@ You see every suggestion. You choose what to use. Nothing in your resume changes
 
 <table>
   <tr>
-    <td width="50%" valign="top"><img src="assets/fit.png" alt="A job's page: why it fits, a fit of 9 out of 10, and each thing the posting asks for, met or not"><br><b>Why it fits</b><br>Each thing the posting asks for, and whether your resume shows it.</td>
-    <td width="50%" valign="top"><img src="assets/hiring-system.png" alt="Getting past the hiring system: the checks a hiring system makes on one application, each passed"><br><b>Getting past the hiring system</b><br>What the employer's system will weigh against this one application.</td>
+    <td width="50%" valign="top"><img src="assets/fit.png" alt="A job as a building: each thing the posting asks for is a window, lit where the resume shows it"><br><b>Why it fits</b><br>Each thing the posting asks for, and whether your resume shows it.</td>
+    <td width="50%" valign="top"><img src="assets/hiring-system.png" alt="Getting past their hiring system: the checks a hiring system makes on one application, five of seven fine"><br><b>Getting past the hiring system</b><br>What the employer's system will weigh against this one application.</td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><img src="assets/held-against-you.png" alt="The resume with a flag above its first line: it doesn't say where the job seeker is free to work"><br><b>What could be held against you</b><br>Shown on the line it's found on, with the fix.</td>
-    <td width="50%" valign="top"><img src="assets/dashboard.png" alt="The dashboard: jobs that fit, closing soon, found this week and applications sent, with where each job stands"><br><b>Where your search stands</b><br>What it read, what it set aside and why, and what you've done.</td>
+    <td width="50%" valign="top"><img src="assets/line-by-line.png" alt="The resume line by line: a row for each job, a brick for each line, gold where the jobs found look for it"><br><b>Your resume, line by line</b><br>Gold lines are what your jobs look for. Move them up, change them, or take one out.</td>
+    <td width="50%" valign="top"><img src="assets/dashboard.png" alt="Home: each job that fits is a building, bigger the more of what it asks the resume shows"><br><b>Where your search stands</b><br>Every job that fits, and where each one stands.</td>
   </tr>
 </table>
 
@@ -76,8 +76,8 @@ When it searches, it sends the job titles and places you approve. When it looks 
 
 | | Download | Runs on | Size |
 | --- | --- | --- | --- |
-| **Windows** | [Warmline-Personal-0.2.0-windows.exe](https://github.com/MichaelLisboa/warmline-personal/releases/download/v0.2.0/Warmline-Personal-0.2.0-windows.exe) | Windows 10 or 11, 64-bit | 62 MB |
-| **Mac** | [Warmline-Personal-0.2.0-mac.dmg](https://github.com/MichaelLisboa/warmline-personal/releases/download/v0.2.0/Warmline-Personal-0.2.0-mac.dmg) | Apple silicon, macOS 13 or later | 94 MB |
+| **Windows** | [Warmline-Personal-0.3.0-windows.exe](https://github.com/MichaelLisboa/warmline-personal/releases/download/v0.3.0/Warmline-Personal-0.3.0-windows.exe) | Windows 10 or 11, 64-bit | 66 MB |
+| **Mac** | [Warmline-Personal-0.3.0-mac.dmg](https://github.com/MichaelLisboa/warmline-personal/releases/download/v0.3.0/Warmline-Personal-0.3.0-mac.dmg) | Apple silicon, macOS 13 or later | 100 MB |
 
 It's an alpha. Things will break. From 0.2.0 on, it updates itself. Still on 0.1.0? Download this one once.
 
