@@ -77,7 +77,7 @@ When it searches, it sends the job titles and places you approve. When it looks 
 | | Download | Runs on | Size |
 | --- | --- | --- | --- |
 | **Windows** | [Warmline-Personal-0.4.0-windows.exe](https://github.com/MichaelLisboa/warmline-personal/releases/download/v0.4.0/Warmline-Personal-0.4.0-windows.exe) | Windows 10 or 11, 64-bit | 66 MB |
-| **Mac** | [Warmline-Personal-0.4.0-mac.dmg](https://github.com/MichaelLisboa/warmline-personal/releases/download/v0.4.0/Warmline-Personal-0.4.0-mac.dmg) | Apple silicon, macOS 13 or later | 100 MB |
+| **Mac** | [Warmline-Personal-0.4.0-mac.dmg](https://github.com/MichaelLisboa/warmline-personal/releases/download/v0.4.0/Warmline-Personal-0.4.0-mac.dmg) | Apple silicon, macOS 13 or later | 71 MB |
 
 It's an alpha. Things will break. From 0.2.0 on, it updates itself. Still on 0.1.0? Download this one once.
 
