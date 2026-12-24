@@ -1,0 +1,159 @@
+Warmline Privacy Policy
+Version 1.0 · Effective December 24, 2026
+
+
+1. About this policy
+
+This policy explains what information A&A LLC (“we”, “us”) receives when you use the version of Warmline for finding a job (the “App”), what the App sends to others so that it can work, and the choices you have.
+
+The short version: the App runs on your device. Your resume, your letters, your mail, and the jobs you mark stay there, and we never collect them. If you choose an AI company’s model in Settings, what that model works on goes to the company, never to us (section 4.3). We receive only two things from the App: your name and email address, if you choose to give them, and anonymous usage statistics, if you agree to send them.
+
+This policy is a notice of our practices. It is not part of the Warmline License Agreement.
+
+
+2. What stays on your device
+
+The App does its work on your own device, using an AI model that runs there. The following are never sent to us, and they leave your device only as section 4 describes:
+
+(a) your resumes, and the resumes and letters the App makes with you;
+(b) your search, the jobs found, what you mark and note on them, and where each application stands;
+(c) what the App reads in your mail, on your LinkedIn profile and website, and in folders you choose, including the list it makes of people you have written with; and
+(d) your settings.
+
+The App keeps these in its own data folder on your device. It keeps your mail password or sign-in, and any keys you add, in your device’s own password store.
+
+You can delete all of it with Delete everything in Settings. Files you saved to your Downloads folder stay until you delete them. Uninstalling the App alone may leave its data folder on your device.
+
+Because we do not receive this information, we cannot read it, recover it for you, or hand it to anyone.
+
+
+3. What we receive
+
+3.1 Your name and email address, if you give them
+
+After you save a resume or a letter, the App asks whether you want to hear about new versions. It fills in the name on your resume and the address of the mail you connected, if any, and sends nothing until you press Send. If you do, it sends us the name and the email address, with the version of the App and the kind of operating system you use (for example “Windows”). If you press Not now, it asks once more after a later file, then never again.
+
+We use your name and email address to tell you about new versions of Warmline. We use them for nothing else, and we do not sell them or share them for anyone else’s marketing.
+
+3.2 Anonymous usage statistics
+
+The App asks whether it may send us anonymous reports, so that we can count how much it is used. Nothing is sent until you say yes. If you agree, a report is sent when the App is first opened on a device, each time it is opened, each time a search is started, and each time a resume is fitted to a job. It contains:
+
+(a) the kind of event and its time;
+(b) a session number, made from the time the App was opened and random digits, that lasts only until you close the App;
+(c) the version of the App, the name and version of your operating system, and your language and region setting (for example “en-US”); and
+(d) for a search or a resume, whether the AI model used was Claude.
+
+A report never contains your resume, your search, a job, your mail, your name, or your email address. It carries no account, device, or advertising identifier, and we cannot link it to you or to your email address.
+
+You can turn these reports off at any time in Settings. The App then sends none.
+
+3.3 Messages you send us
+
+If you write to us, we receive what you send, including your email address, and use it to answer you.
+
+
+4. What the App sends to others
+
+To find jobs and read what you connect, the App connects from your device directly to the services below. These connections do not pass through us. As with any internet connection, each service sees the IP address your device connects from, and handles what it receives under its own privacy policy.
+
+4.1 To look for jobs
+
+(a) Job sites and employers’ job pages, such as Workable, Himalayas, Greenhouse, Lever, Ashby, EURES, NHS Jobs, Teaching Vacancies, and MyCareersFuture, receive the job titles and places you search for, or a request for a posting. Which ones are asked depends on where and for what you search.
+(b) A search service receives job titles and places, and the names of companies you are interested in. With Basic search that is Yandex or, when it finds nothing, other search engines such as DuckDuckGo, Bing, and Brave. With Advanced search it is Tavily, using your own key.
+(c) For a job you take up, Google News receives the company’s name, and the App opens public web pages about the company.
+
+None of these is sent your name, your resume, your email address, or anything from your mail.
+
+4.2 To read what you connect
+
+(a) Your mail. The App signs in to your own mail provider and reads your mail there. It does not send, change, or delete mail, and it marks nothing as read. To find your provider’s server, it sends the part of your address after the @, never the whole address, to a public directory run for Mozilla Thunderbird, and looks that domain up in the internet’s address system. With a Microsoft account, you sign in on Microsoft’s own page.
+(b) Your LinkedIn profile. If you give its address, the App opens it in a browser on your device, signed in to your own account. LinkedIn sees the visit as yours. The App does not see your LinkedIn password. That browser keeps you signed in, in the App’s data folder, until you use Delete everything.
+(c) Your website. If you give its address, the App reads it as any visitor would.
+
+4.3 An AI company you choose
+
+In Settings, under AI, you can have the App work with a model from Anthropic (Claude), OpenAI (ChatGPT), or Google (Gemini) instead of one on your device, using a key from your own account with that company. Nothing is sent to the company until you add your key and agree. From then until you choose a model on your device again, the App sends the company what its model needs to do the App’s work: the text of your resume, your search, the jobs found, your letters, and the parts of your mail, LinkedIn profile, website, and files that the App asks it to read. With Claude, Anthropic may also search the web and open pages about a company for the App.
+
+The App sends your key only to that company. You can remove it at any time in Settings, and Delete everything removes it too.
+
+4.4 To set itself up and stay current
+
+(a) Ollama (ollama.com) and, where that cannot be reached, Hugging Face (huggingface.co), to download the AI engine and models;
+(b) GitHub (github.com), to check for and download updates of the App;
+(c) GeoNames (geonames.org), to download a list of towns, so that distances are worked out on your device; and
+(d) the European Central Bank (ecb.europa.eu), for exchange rates.
+
+These receive nothing about you or your search.
+
+4.5 To send us the items in section 3
+
+Our website, alucrative.com, hosted by Netlify, receives your name and email address if you give them. Aptabase receives the usage statistics if you agree to them. Aptabase states that it does not keep your IP address: it turns it, together with a salt that it discards every 24 hours, into an anonymous identifier that cannot be followed from one day to the next or from one app to another, and it may work out a country and region from it.
+
+
+5. Our website
+
+This policy covers the App. Visits to alucrative.com, where the App can be downloaded, are covered by the privacy statement on that site.
+
+
+6. Who we share information with
+
+We do not sell personal information, and we do not share it for advertising.
+
+We use service providers that handle information for us: Netlify, which stores the names and email addresses sent to our website, and Aptabase, which receives the anonymous usage statistics. They may use the information only to provide their service to us.
+
+We may disclose information if the law requires it, to protect our rights or the safety of others, or as part of a merger, sale, or reorganization of our business. From the App, the only personal information we hold is the names, email addresses, and messages sent to us.
+
+
+7. How long we keep it
+
+We keep your name and email address until you ask us to delete them or we stop sending news about Warmline. We keep messages you send us for as long as we need them to answer you and to keep a record of the exchange. Usage statistics are anonymous; Aptabase stores them in the United States for up to five years.
+
+
+8. Your choices and rights
+
+You can:
+
+(a) use the App without giving us a name or an email address;
+(b) use it without connecting your email, LinkedIn, or a website;
+(c) say no to usage statistics when the App asks, or change your answer at any time in Settings;
+(d) keep the AI model on your device, so that what it reads is not sent to an AI company;
+(e) ask us to delete your name and email address, by writing to chicago@merchantsdiary.com. We will delete them within 30 days, except what the law requires us to keep;
+(f) stop news from us at any time, by replying to any message we send or writing to the same address; and
+(g) delete everything the App holds on your device with Delete everything in Settings.
+
+Depending on where you live, the law may also give you the right to ask what personal information we hold about you, to have it corrected or deleted, to receive a copy of it, to object to or restrict our use of it, and to complain to a data protection authority. To use any of these rights, write to chicago@merchantsdiary.com. We will not treat you differently for doing so.
+
+
+9. Children
+
+The App is not directed to children under 16, and we do not knowingly collect personal information from them. If you believe a child has given us a name or an email address, write to us and we will delete it.
+
+
+10. Security
+
+What the App keeps is stored only on your device and is protected by its security. What the App sends to an AI company you choose, to your mail provider, and to us travels over an encrypted connection. No method of storage or transmission is perfectly secure.
+
+
+11. Changes to this policy
+
+We may change this policy. If a change is material, we will tell you in the App before it takes effect. The version and effective date at the top show which text is current.
+
+
+12. Contact
+
+A&A LLC
+chicago@merchantsdiary.com
+
+
+COUNTRY ADDENDUM
+
+C1. United States
+
+California residents: we collect the categories of personal information described in section 3 (identifiers, namely a name and an email address you choose to give, and the content of messages you send us) for the purposes described there. We do not sell personal information, do not share it for cross-context behavioral advertising, and do not use sensitive personal information. You have the rights to know, to delete, and to correct described in section 8, and the right not to be discriminated against for using them.
+
+C2. European Economic Area, United Kingdom, and Switzerland
+
+A&A LLC is the controller of the personal information described in section 3. We rely on your consent to send you news about Warmline at the email address you give, and you can withdraw it at any time. We rely on your consent to collect anonymous usage statistics, and you can withdraw it at any time in Settings. We rely on our legitimate interest in answering people who write to us to handle messages.
+
+We are based in the United States, and our service providers store information there. Where the law requires it, we rely on appropriate safeguards, such as standard contractual clauses, for that transfer.

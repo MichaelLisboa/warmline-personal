@@ -1,7 +1,7 @@
 <div align="center">
   <img src="assets/icon.png" alt="" width="88">
   <h1>Warmline Personal</h1>
-  <p><b>Looking for work is a full-time job. Warmline Personal takes the painful part.</b><br>Every weekday morning it finds jobs that fit you, and gets your resume past the systems built to block it. All of it on your own computer.</p>
+  <p><b>Looking for work is a full-time job. Warmline Personal takes the painful part.</b><br>It finds jobs that fit you, and helps your resume get past the systems built to block it. All of it on your own computer.</p>
   <p>
     <a href="https://github.com/MichaelLisboa/warmline-personal/releases/latest"><img src="https://img.shields.io/github/v/release/MichaelLisboa/warmline-personal?label=version&color=d9773a" alt="Latest version"></a>
     <img src="https://img.shields.io/badge/for-Windows%20and%20Mac-5b6470" alt="Windows and Mac">
@@ -9,20 +9,24 @@
     <img src="https://img.shields.io/badge/stage-alpha-5b6470" alt="Alpha">
   </p>
   <p>
-    <a href="https://github.com/MichaelLisboa/warmline-personal/releases/download/v0.4.0/Warmline-Personal-0.4.0-windows.exe"><img src="assets/windows.svg" alt="Download for Windows" width="113"></a>
-    <a href="https://github.com/MichaelLisboa/warmline-personal/releases/download/v0.4.0/Warmline-Personal-0.4.0-mac.dmg"><img src="assets/mac.svg" alt="Download for Mac" width="80"></a>
+    <a href="https://github.com/MichaelLisboa/warmline-personal/releases/download/v0.5.0/Warmline-Personal-0.5.0-windows.exe"><img src="assets/windows.svg" alt="Download for Windows" width="113"></a>
+    <a href="https://github.com/MichaelLisboa/warmline-personal/releases/download/v0.5.0/Warmline-Personal-0.5.0-mac.dmg"><img src="assets/mac.svg" alt="Download for Mac" width="80"></a>
   </p>
 </div>
 
 <p align="center">
-  <img src="assets/warmline.png" alt="Warmline Personal on three screens: a resume with suggested changes to accept or turn down, Jillian starting the setup, and the day's three next steps" width="100%">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/film-still.jpg">
+    <source type="image/avif" srcset="assets/film.avif">
+    <img src="assets/film.webp" alt="A 20-second film of Warmline, with its words on screen. Looking for a job is a job nobody likes. Warmline is an app that finds jobs and helps you apply. Jobs that fit you, found for you. See what each one asks, and where your resume shows it. Software often screens your resume first. See what could get yours rejected, and fix it. AI on your side. Free until the end of the year." width="640">
+  </picture>
 </p>
 
 <table>
   <tr>
     <td width="33%" valign="top"><b>Your resume</b><br>Every change suggested. None made without your yes.</td>
     <td width="34%" valign="top"><b>Jillian</b><br>She walks you through setup, out loud.</td>
-    <td width="33%" valign="top"><b>Today</b><br>Three things to do today. The rest can wait.</td>
+    <td width="33%" valign="top"><b>Today</b><br>One thing to do at a time. The rest can wait.</td>
   </tr>
 </table>
 
@@ -36,25 +40,29 @@ So, don't give them anything to filter.
 
 That's the job I built Warmline Personal for. It does the painful part, so you can focus on the part that matters: talking to people.
 
-## What it does every morning
+## What it does
 
-- **Finds jobs that fit you.** It reads hundreds of postings on job boards, and on companies' own careers pages if you turn on advanced search. It keeps the ones that match your work, your level and how far you'll travel. On its first real run it read 729 postings and kept the 18 that fit, in 7 minutes.
+- **Finds jobs that fit you.** It reads hundreds of postings on job boards and on companies' own careers pages. It keeps the ones that match your work, your level and how far you'll travel. On its first real run it read 729 postings and kept the 18 that fit, in 7 minutes.
 - **Skips the dead ones.** A job posted 60 days ago isn't a real job. Neither is one that already closed. It sets them aside and tells you how many.
 - **Says why each one fits.** Every job gets a score out of 10, built from what the posting asks for and whether your resume shows it. Yes, partly or no, with the reason.
 - **Reads your resume like a hiring system does.** Can a system read it? Does it have your dates, your town, your headings? Then it reads it like a person with a bias might, for two dozen signs of your age, family, origin, faith or health. Each comes with a fix, and with how strong the evidence behind it is.
-- **Finds the work your resume forgot.** With your OK, it reads your LinkedIn, your email and your folders for clients and projects your resume leaves out.
+- **Finds the work your resume forgot.** With your OK, it reads your LinkedIn, your website and your folders for clients and projects your resume leaves out.
+- **Remembers who you know.** It reads your email for the people you know at companies. When one of them is where a job is, the job tells you. You do the talking.
 - **Notices when they write back.** "Not this time." "Can you talk Tuesday?" It puts the reply at the top of your day, and you decide what it means.
 
 You see every suggestion. You choose what to use. Nothing in your resume changes without your yes, and Warmline Personal never applies, sends or posts anything for you.
 
 <table>
   <tr>
-    <td width="50%" valign="top"><img src="assets/fit.png" alt="A job as a building: each thing the posting asks for is a window, lit where the resume shows it"><br><b>Why it fits</b><br>Each thing the posting asks for, and whether your resume shows it.</td>
-    <td width="50%" valign="top"><img src="assets/hiring-system.png" alt="Getting past their hiring system: the checks a hiring system makes on one application, five of seven fine"><br><b>Getting past the hiring system</b><br>What the employer's system will weigh against this one application.</td>
+    <td colspan="2" valign="top"><img src="assets/home.png" alt="Today: each job that fits is a building in a town, bigger the more of what it asks the resume shows"><br><b>Where your search stands</b><br>Every job that fits is a building. The better it fits, the bigger it stands.</td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><img src="assets/line-by-line.png" alt="The resume line by line: a row for each job, a brick for each line, gold where the jobs found look for it"><br><b>Your resume, line by line</b><br>Gold lines are what your jobs look for. Move them up, change them, or take one out.</td>
-    <td width="50%" valign="top"><img src="assets/dashboard.png" alt="Home: each job that fits is a building, bigger the more of what it asks the resume shows"><br><b>Where your search stands</b><br>Every job that fits, and where each one stands.</td>
+    <td width="50%" valign="top"><img src="assets/fit.png" alt="A job as a building: each thing the posting asks for is a window, lit where the resume shows it"><br><b>Why it fits</b><br>Each thing the posting asks for, and whether your resume shows it.</td>
+    <td width="50%" valign="top"><img src="assets/hiring-system.png" alt="How the resume reads to a hiring system: what to fix first, with the reason for each"><br><b>Getting past the hiring system</b><br>What those systems could hold against you, and how to fix it.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="assets/resume.png" alt="The resume with notes beside it, each pointing at the lines it is about, with a change to accept or dismiss"><br><b>Your resume</b><br>Notes point at the line they're about. Accept the change, or write your own.</td>
+    <td width="50%" valign="top"><img src="assets/contacts.png" alt="The people you know at companies, those at a company with a job first"><br><b>Who you know</b><br>The people you've written with, and the jobs where they work.</td>
   </tr>
 </table>
 
@@ -64,20 +72,22 @@ You see every suggestion. You choose what to use. Nothing in your resume changes
 
 Anyone looking for work. Laid off. Changing careers. Coming back after time away. Or just tired of shouting into the void.
 
-If you're out of work, there's pressure on you from every side. Warmline Personal was built for that. It won't nag you. It gives you at most three things to do today, and the rest can wait.
+If you're out of work, there's pressure on you from every side. Warmline Personal was built for that. It won't nag you. It gives you one thing to do at a time, and the rest can wait.
 
 ## Your stuff stays yours
 
-Warmline Personal runs on your own computer, AI included. It only reads what you give it: your email, your LinkedIn, your folders. Your resume and your mail stay on the machine, unless you choose a cloud AI in Settings.
+Warmline Personal runs on your own computer, AI included. It only reads what you give it: your email, your LinkedIn, your website, your folders. Your resume and your mail stay on the machine, unless you choose a cloud AI in Settings.
 
-When it searches, it sends the job titles and places you approve. When it looks up a company, it sends the company's name. That's it.
+When it searches, it sends the job titles and places you approve. When it looks up a company, it sends the company's name. When you connect your email, it looks up your provider by the part after the @, never the whole address.
+
+It also asks you two things. Can it count how often it's used, with no name on it? And do you want to hear about new versions? Say no, and it sends neither. The whole story is in the [privacy policy](privacy.txt).
 
 ## Get it
 
 | | Download | Runs on | Size |
 | --- | --- | --- | --- |
-| **Windows** | [Warmline-Personal-0.4.0-windows.exe](https://github.com/MichaelLisboa/warmline-personal/releases/download/v0.4.0/Warmline-Personal-0.4.0-windows.exe) | Windows 10 or 11, 64-bit | 66 MB |
-| **Mac** | [Warmline-Personal-0.4.0-mac.dmg](https://github.com/MichaelLisboa/warmline-personal/releases/download/v0.4.0/Warmline-Personal-0.4.0-mac.dmg) | Apple silicon, macOS 13 or later | 71 MB |
+| **Windows** | [Warmline-Personal-0.5.0-windows.exe](https://github.com/MichaelLisboa/warmline-personal/releases/download/v0.5.0/Warmline-Personal-0.5.0-windows.exe) | Windows 10 or 11, 64-bit | 66 MB |
+| **Mac** | [Warmline-Personal-0.5.0-mac.dmg](https://github.com/MichaelLisboa/warmline-personal/releases/download/v0.5.0/Warmline-Personal-0.5.0-mac.dmg) | Apple silicon, macOS 13 or later | 71 MB |
 
 It's an alpha. Things will break. From 0.2.0 on, it updates itself. Still on 0.1.0? Download this one once.
 
@@ -96,7 +106,7 @@ Jillian keeps you company while it downloads. Go make a coffee.
 
 - 8 GB of memory, or 16 GB for a faster run
 - About 10 GB of free space
-- An internet connection the first time, and for each morning's search
+- An internet connection the first time, and for each search
 
 ## Something broke?
 
@@ -109,5 +119,5 @@ Thanks for trying it. And good luck out there.
 ---
 
 <p align="center">
-  <sub><a href="https://github.com/MichaelLisboa/warmline-personal/issues">Report a problem</a> | <a href="https://github.com/MichaelLisboa/warmline-personal/releases">All versions</a></sub>
+  <sub><a href="https://github.com/MichaelLisboa/warmline-personal/issues">Report a problem</a> | <a href="https://github.com/MichaelLisboa/warmline-personal/releases">All versions</a> | <a href="license.txt">License agreement</a> | <a href="privacy.txt">Privacy policy</a></sub>
 </p>

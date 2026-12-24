@@ -1,0 +1,161 @@
+Warmline License Agreement and Terms of Service
+Version 1.0 · Effective December 24, 2026
+
+
+CORE TERMS
+
+1. About these terms
+
+These terms are a contract between you and A&A LLC (“we”, “us”). They cover your use of the version of Warmline for finding a job, and its updates and related services (together, the “App”).
+
+By installing the App or using it, you accept these terms. If you do not accept them, do not use the App.
+
+You must be at least 16 years old to use the App. If you are under the age of majority where you live, a parent or guardian must accept these terms for you.
+
+These terms have three parts: the core terms, the App Supplement, and the Country Addendum for the country where you live. If they conflict, the Country Addendum prevails, then the App Supplement, then the core terms. Nothing in these terms removes rights that the law of your country says cannot be removed.
+
+Our Privacy Policy explains how we handle personal information. It is a notice of our practices and is not part of this contract.
+
+2. License
+
+We grant you a personal, limited, non-exclusive, non-transferable, non-sublicensable, revocable license to install and use the App on devices you own or control, as long as you follow these terms. The App is licensed to you, not sold.
+
+You must not, and must not help anyone else to: (a) copy, modify, or create derivative works of the App; (b) reverse engineer, decompile, or disassemble the App, or try to obtain its source code, algorithms, or data structures; (c) get around any technical limit or security feature; (d) sell, rent, lend, sublicense, or redistribute the App or access to it; (e) use the App or its output to build or train a competing product, service, or model; or (f) remove any copyright, trademark, or other notice.
+
+These limits apply except to the extent the law, or the open-source license of a part of the App, gives you a right that cannot be waived.
+
+We may update, change, suspend, or discontinue the App or any feature at any time. Updates are covered by these terms.
+
+3. Ownership and classes of information
+
+Company IP. We and our licensors own the App and everything in it, including software, prompts, interface, artwork, recorded voice, methods, documentation, and the arrangement and presentation of information (“Company IP”). All rights not expressly granted to you are reserved.
+
+Third-party data. Job postings, company pages, news, and other information the App finds for you come from third parties and remain subject to their rights and terms. You may use them to look for work. You must not redistribute them.
+
+Your Content. You keep ownership of the information you enter, upload, or connect to the App, such as your resume, your search, your mail, and your notes (“Your Content”), and of the resumes and letters you make from it. Your Content is stored on your device. We do not receive it, and we need no license to it. You confirm that you have the right to use Your Content with the App and that it does not infringe anyone’s rights.
+
+4. Acceptable use and security
+
+You must not use the App to: (a) break any law; (b) infringe anyone’s rights; (c) harass, threaten, impersonate, or deceive anyone; (d) read a mailbox, an account, or a profile that is not yours without its owner’s permission; (e) gain or attempt unauthorized access to any system, account, or data; or (f) overload or interfere with the App or with a site it reads.
+
+5. Feedback
+
+If you send us feedback or suggestions, you grant us a perpetual, irrevocable, worldwide, royalty-free license to use them for any purpose without payment or credit to you.
+
+Do not send us ideas that you consider confidential or that belong to someone else. Unsolicited ideas are not treated as confidential and create no obligation on us.
+
+6. AI features
+
+The App uses AI models to read what you give it and to produce output. The models run on your device, unless you choose an AI company’s model as described below. Your inputs and the output are not sent to us, and we do not use them to train any model.
+
+The App downloads its AI models from third parties, and their license terms apply to those models. If you connect the App to an AI company with your own key, what its model works on is sent to that company, its terms apply, and your account with it pays for the use.
+
+Output is generated automatically. It may be inaccurate, incomplete, or similar to output given to other users. Check it before you rely on it.
+
+As between you and us, you may use output produced for you, subject to these terms and to the rights of others. We do not promise that output is unique or that it can be protected by intellectual property law.
+
+7. Third-party services, open source, and trademarks
+
+The App reads and links to services provided by others, such as job sites, search services, mail providers, and LinkedIn. Their terms apply to those services, and we are not responsible for them.
+
+Parts of the App are licensed under open-source licenses. Those licenses govern those parts. The notices are in the App, in Settings, under About Warmline.
+
+Our names, logos, and product names are our trademarks. These terms give you no right to use them, other than to refer truthfully to the App. Other trademarks belong to their owners.
+
+8. Disclaimers
+
+The App is provided “as is” and “as available”. To the fullest extent the law allows, we give no warranties, express or implied, including implied warranties of merchantability, fitness for a particular purpose, and non-infringement.
+
+We do not promise that the App will be uninterrupted, secure, or free of errors, or that any information in it, including job postings and other third-party information, is accurate, complete, or current.
+
+The App provides information only. It is not legal, immigration, tax, financial, or other professional advice. You are responsible for your own decisions.
+
+9. Limit on liability
+
+To the fullest extent the law allows: (a) we are not liable for indirect, incidental, special, consequential, exemplary, or punitive loss, or for loss of profits, revenue, business, employment, goodwill, anticipated savings, or data; and (b) our total liability for all claims relating to the App or these terms is limited to the amount you paid us for the App in the 12 months before the claim arose.
+
+These limits apply to every kind of claim, whether in contract, tort (including negligence), or otherwise.
+
+Nothing in these terms limits liability for fraud, for willful misconduct, for gross negligence, for death or personal injury caused by negligence, or for anything else that cannot be limited under the law that applies to you.
+
+10. Indemnity for business users
+
+If you use the App for a business, you will defend us and pay our losses and reasonable costs arising from any third-party claim that results from Your Content, your unlawful use of the App, or your breach of these terms. This section does not apply to consumers.
+
+11. Ending
+
+You may stop using the App at any time. We may end your license if you breach these terms, if we need to for security or legal reasons, or if we discontinue the App. Where we reasonably can, we will tell you first and give reasons.
+
+When your license ends, you must stop using the App. What the App made for you stays yours. The sections on ownership, feedback, disclaimers, liability, indemnity, disputes, and general terms continue to apply.
+
+12. Changes to these terms
+
+We may change these terms. Each version has a number and an effective date, and earlier versions are available on request.
+
+If a change materially affects you, we will tell you in the App. If you keep using the App after that, you accept the change. If you do not accept it, you must stop using the App.
+
+13. Governing law and disputes
+
+If you have a concern, contact us first at chicago@merchantsdiary.com. We will try to resolve it within 30 days.
+
+These terms are governed by the law of the State of Delaware, without regard to its conflict-of-law rules. The courts of Delaware have jurisdiction over any dispute.
+
+If you are a consumer, this section does not remove the protection of the mandatory laws of the country where you live, or any right you have to bring a claim in the courts of that country.
+
+14. General
+
+These terms, the App Supplement, and the Country Addendum are the entire agreement between you and us about the App.
+
+If any part of these terms is found to be unenforceable, the rest remains in effect. If we do not enforce a right, we have not waived it.
+
+You may not transfer your rights under these terms. We may transfer ours to an affiliate or to a successor to our business.
+
+You must comply with export control and sanctions laws that apply to you.
+
+These terms are written in English. If we provide a translation and it differs from the English version, the English version controls, except where the law of your country requires the local-language version to control.
+
+Contact: A&A LLC, chicago@merchantsdiary.com.
+
+
+APP SUPPLEMENT
+
+S1. Scope
+
+This supplement applies to the version of Warmline for finding a job. It adds to the core terms and prevails over them for the App.
+
+S2. Not an employer, a recruiter, or an employment agency
+
+The App helps you look for work. We are not an employer, a recruiter, or an employment agency, we do not act for any employer, and we do not submit applications for you. We do not promise that you will get an interview, an offer, or a job.
+
+S3. Job postings
+
+Job postings come from job sites and employers, and from what you paste in. We do not check them. A posting may be out of date, closed, incomplete, or false. Check it with the employer before you act on it, and before you give anyone your personal or bank details or any money.
+
+How well a job fits, what it asks for, its distance, its pay, and its closing date are read or worked out automatically and may be wrong. Jobs the App leaves out, or marks as weaker matches, may still suit you.
+
+S4. Your resume and letters
+
+The App suggests changes to your resume and drafts letters for you. You decide what goes in. You are responsible for everything you send: read it first, and make sure it is true.
+
+What the App says about hiring systems, about what employers may hold against you, and about how recruiters read is general information. It does not describe what any one employer will do.
+
+S5. Your mail
+
+If you connect your email, the App reads it to find replies to your applications and the people you have written with. It does not send, change, or delete mail. You must have the right to connect the mailbox. A work mailbox may be covered by your employer’s rules.
+
+S6. LinkedIn and other sites you sign in to
+
+If you give the App your LinkedIn profile’s address, it opens your profile in a browser on your device, where you sign in yourself. The App does not see your LinkedIn password. LinkedIn’s terms apply to your account and limit the use of automated tools. LinkedIn may restrict an account it believes uses them. Whether to have the App read your profile is your choice, and you can use the App without it.
+
+S7. No accounts, and your name and email address
+
+The App does not use accounts. If you give us your name and email address, we use them to tell you about new versions of Warmline. You can ask us to delete them at any time by writing to chicago@merchantsdiary.com. We will delete them within 30 days, except what the law requires us to keep.
+
+
+COUNTRY ADDENDUM
+
+C1. United States
+
+Some states do not allow the exclusion of implied warranties or the limitation of certain damages, so parts of the Disclaimers and Limit on liability sections may not apply to you.
+
+California residents: under California Civil Code section 1789.3, you may contact the Complaint Assistance Unit of the Division of Consumer Services of the California Department of Consumer Affairs. Your privacy rights are described in our Privacy Policy.
