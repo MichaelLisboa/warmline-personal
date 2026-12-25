@@ -18,7 +18,7 @@
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/film-still.jpg">
     <source type="image/avif" srcset="assets/film.avif">
-    <img src="assets/film.webp" alt="A 20-second film of Warmline, with its words on screen. Looking for a job is a job nobody likes. Warmline is an app that finds jobs and helps you apply. Jobs that fit you, found for you. See what each one asks, and where your resume shows it. Software often screens your resume first. See what could get yours rejected, and fix it. AI on your side. Free until the end of the year." width="640">
+    <img src="assets/film.webp" alt="A 30-second film of Warmline, with its words on screen. Looking for a job is a job nobody likes. Warmline finds jobs and helps you apply. From hundreds of jobs to the few that fit you, in about ten minutes. Your graduation year gives away your age. See what could count against you, and fix it. A resume and a letter for every job. Every change is your call. Know someone there? Warmline tells you. Warmline: AI on your side." width="640">
   </picture>
 </p>
 
