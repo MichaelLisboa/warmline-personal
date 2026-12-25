@@ -9,8 +9,8 @@
     <img src="https://img.shields.io/badge/stage-alpha-5b6470" alt="Alpha">
   </p>
   <p>
-    <a href="https://github.com/MichaelLisboa/warmline-personal/releases/download/v0.5.3/Warmline-Personal-0.5.3-windows.exe"><img src="assets/windows.svg" alt="Download for Windows" width="113"></a>
-    <a href="https://github.com/MichaelLisboa/warmline-personal/releases/download/v0.5.3/Warmline-Personal-0.5.3-mac.dmg"><img src="assets/mac.svg" alt="Download for Mac" width="80"></a>
+    <a href="https://github.com/MichaelLisboa/warmline-personal/releases/download/v0.5.4/Warmline-Personal-0.5.4-windows.exe"><img src="assets/windows.svg" alt="Download for Windows" width="113"></a>
+    <a href="https://github.com/MichaelLisboa/warmline-personal/releases/download/v0.5.4/Warmline-Personal-0.5.4-mac.dmg"><img src="assets/mac.svg" alt="Download for Mac" width="80"></a>
   </p>
 </div>
 
@@ -86,8 +86,8 @@ It also asks you two things. Can it count how often it's used, with no name on i
 
 | | Download | Runs on | Size |
 | --- | --- | --- | --- |
-| **Windows** | [Warmline-Personal-0.5.3-windows.exe](https://github.com/MichaelLisboa/warmline-personal/releases/download/v0.5.3/Warmline-Personal-0.5.3-windows.exe) | Windows 10 or 11, 64-bit | 66 MB |
-| **Mac** | [Warmline-Personal-0.5.3-mac.dmg](https://github.com/MichaelLisboa/warmline-personal/releases/download/v0.5.3/Warmline-Personal-0.5.3-mac.dmg) | Apple silicon, macOS 13 or later | 71 MB |
+| **Windows** | [Warmline-Personal-0.5.4-windows.exe](https://github.com/MichaelLisboa/warmline-personal/releases/download/v0.5.4/Warmline-Personal-0.5.4-windows.exe) | Windows 10 or 11, 64-bit | 66 MB |
+| **Mac** | [Warmline-Personal-0.5.4-mac.dmg](https://github.com/MichaelLisboa/warmline-personal/releases/download/v0.5.4/Warmline-Personal-0.5.4-mac.dmg) | Apple silicon, macOS 13 or later | 71 MB |
 
 It's an alpha. Things will break. From 0.2.0 on, it updates itself. Still on 0.1.0? Download this one once.
 
